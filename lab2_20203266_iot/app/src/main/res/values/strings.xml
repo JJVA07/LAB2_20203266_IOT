@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppIOT - Lab2</string>
+    <string name="guardar">Guardar</string>
+    <string name="borrar">Borrar</string>
+</resources>
